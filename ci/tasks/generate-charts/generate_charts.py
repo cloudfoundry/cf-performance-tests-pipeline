@@ -83,6 +83,7 @@ def generate_chart(prefix, chart_destination: str, file_paths: List[str], simpli
     # sharey=True prints the same range on all y axes -> good for global comparison of all response times
     # sharey=False adapts the scale for each test -> shows more details for each test
     fig, axs = plt.subplots(len(test_results), 1, sharex=True, sharey=False)
+    axs = np.atleast_1d(axs)
 
     if len(test_executions) > 50:
         width_per_test = 0.3
