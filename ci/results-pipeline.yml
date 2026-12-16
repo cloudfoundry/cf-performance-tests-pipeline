@@ -49,10 +49,8 @@ jobs:
     trigger: true
   - task: generate-charts-rails-postgres-15
     file: cf-performance-tests-pipeline/ci/tasks/generate-charts/task.yml
-    input_mapping:
-      cf-performance-tests-pipeline: results
     output_mapping:
-      cf-performance-tests-pipeline: results-with-rails-postgres-15-charts
+      results: results-with-rails-postgres-15-charts
     params:
       GIT_COMMIT_EMAIL: ((ari-wg-gitbot-email))
       GIT_COMMIT_USERNAME: ((ari-wg-gitbot-username))
@@ -62,9 +60,9 @@ jobs:
   - task: generate-charts-rails-postgres-16
     file: cf-performance-tests-pipeline/ci/tasks/generate-charts/task.yml
     input_mapping:
-      cf-performance-tests-pipeline: results-with-rails-postgres-15-charts
+      results: results-with-rails-postgres-15-charts
     output_mapping:
-      cf-performance-tests-pipeline: results-with-rails-postgres-15-16-charts
+      results: results-with-rails-postgres-15-16-charts
     params:
       GIT_COMMIT_EMAIL: ((ari-wg-gitbot-email))
       GIT_COMMIT_USERNAME: ((ari-wg-gitbot-username))
@@ -74,9 +72,9 @@ jobs:
   - task: generate-charts-rails-mysql
     file: cf-performance-tests-pipeline/ci/tasks/generate-charts/task.yml
     input_mapping:
-      cf-performance-tests-pipeline: results-with-rails-postgres-15-16-charts
+      results: results-with-rails-postgres-15-16-charts
     output_mapping:
-      cf-performance-tests-pipeline: results-with-all-charts
+      results: results-with-all-charts
     params:
       GIT_COMMIT_EMAIL: ((ari-wg-gitbot-email))
       GIT_COMMIT_USERNAME: ((ari-wg-gitbot-username))

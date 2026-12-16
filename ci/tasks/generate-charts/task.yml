@@ -7,9 +7,10 @@ image_resource:
 
 inputs:
 - name: cf-performance-tests-pipeline
+- name: results
 
 outputs:
-- name: cf-performance-tests-pipeline
+- name: results
 
 run:
   path: cf-performance-tests-pipeline/ci/tasks/generate-charts/task.sh
