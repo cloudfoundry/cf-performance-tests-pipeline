@@ -1,8 +1,8 @@
 | version   | rails-postgres15   | rails-postgres     | rails-mysql        |
 |:----------|:-------------------|:-------------------|:-------------------|
 | v64.1.0   | :white_check_mark: | :white_check_mark: | :x:                |
-| v64.0.0   | :x:                | :white_check_mark: | :white_check_mark: |
-| v63.1.0   | :x:                | :white_check_mark: | :white_check_mark: |
+| v64.0.0   | :x:                | :x:                | :white_check_mark: |
+| v63.1.0   | :x:                | :x:                | :white_check_mark: |
 | v62.5.0   | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | v62.1.0   | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | v61.1.0   | :white_check_mark: | :white_check_mark: | :white_check_mark: |
